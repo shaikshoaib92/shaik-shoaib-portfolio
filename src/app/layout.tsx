@@ -18,7 +18,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Shaik Shoaib | Full-Stack Developer",
   description:
-    "Portfolio of Shaik Shoaib — Full-Stack Developer building digital experiences that make a difference.",
+    "Portfolio of Shaik Shoaib — Full-Stack Developer Building products, not just features",
 };
 
 export default function RootLayout({

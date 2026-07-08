@@ -1,7 +1,7 @@
 export const personalInfo = {
   name: "Shaik Shoaib",
   role: "Full-Stack Developer",
-  tagline: "Building digital experiences that make a difference.",
+  tagline: "Building products, not just features",
   email: "shaikshoaibdev@gmail.com",
   github: "https://github.com/shaikshoaib92",
   linkedin: "https://www.linkedin.com/in/shaik-shoaib-dev",
