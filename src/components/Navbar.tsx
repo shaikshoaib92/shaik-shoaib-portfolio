@@ -39,7 +39,7 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
         <Link href="/" className="flex items-center">
           <Image
-            src={resolvedTheme === "dark" ? "/shaik-shoaib-logo-dark.png" : "/shaik-shoaib-logo-light.png"}
+            src={resolvedTheme === "dark" ? "/logo-dark-v3.png" : "/logo-light-v2.png"}
             alt="Shaik Shoaib"
             width={140}
             height={32}

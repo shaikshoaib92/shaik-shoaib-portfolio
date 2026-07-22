@@ -27,10 +27,10 @@ export const projects: Project[] = [
     description:
       "A Quick video calling application built using webRTC and socket.io. It allows users to create and join video calls with a unique link.",
     techStack: ["React", "Node.js", "WebRTC", "Socket.io"],
-    liveUrl: "https://pulse.example.com",
-    githubUrl: "https://github.com/shaikshoaib/pulse",
-    webImage: "/pulse-table.png",
-    mobileImage: "/pulse-mobile.png",
+    liveUrl: "https://pulse.shaikshoaib.site",
+    githubUrl: "https://github.com/shaikshoaib92/pulse",
+    webImage: "/pulse-web-v3.png",
+    mobileImage: "/pulse-mobile-v2.png",
   },
   // {
   //   title: "DevConnect",
