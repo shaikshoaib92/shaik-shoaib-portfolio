@@ -32,16 +32,16 @@ export const projects: Project[] = [
     webImage: "/pulse-web-v3.png",
     mobileImage: "/pulse-mobile-v2.png",
   },
-  // {
-  //   title: "DevConnect",
-  //   description:
-  //     "A developer collaboration platform with real-time chat, code sharing, and project management tools. Built for teams who ship fast.",
-  //   techStack: ["Next.js", "Socket.io", "PostgreSQL", "Redis"],
-  //   liveUrl: "https://devconnect.example.com",
-  //   githubUrl: "https://github.com/shaikshoaib/devconnect",
-  //   webImage: "/projects/devconnect-web.png",
-  //   mobileImage: "/projects/devconnect-mobile.png",
-  // },
+  {
+    title: "Colab (Under Development)",
+    description:
+      "A real-time collaboration platform that allows users to chat and conduct virtual meetings with video and audio capabilities.",
+    techStack: ["Vite", "media soup","Socket.io", "PostgreSQL", "Redis"],
+    liveUrl: "https://colab.shaikshoaib.site",
+    githubUrl: "https://github.com/shaikshoaib92/colab",
+    webImage: "/colab/colab-web-v1.png",
+    mobileImage: "/colab/colab-mobile-v1.png",
+  }
   // {
   //   title: "TaskFlow",
   //   description:
