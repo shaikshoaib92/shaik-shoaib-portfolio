@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { useTheme } from "next-themes";
 import ThemeToggle from "./ThemeToggle";
 
 const navLinks = [
@@ -18,7 +17,6 @@ const navLinks = [
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const { resolvedTheme } = useTheme();
   const pathname = usePathname();
   const isHome = pathname === "/";
 
@@ -39,11 +37,20 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
         <Link href="/" className="flex items-center">
           <Image
-            src={resolvedTheme === "dark" ? "/logo-dark-v3.png" : "/logo-light-v2.png"}
+            src="/logo-light-v2.png"
             alt="Shaik Shoaib"
             width={140}
             height={32}
             priority
+            className="block dark:hidden"
+          />
+          <Image
+            src="/logo-dark-v3.png"
+            alt="Shaik Shoaib"
+            width={140}
+            height={32}
+            priority
+            className="hidden dark:block"
           />
         </Link>
 
